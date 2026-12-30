@@ -1,0 +1,75 @@
+{
+  "name": "@avioweave/typeface",
+  "version": "0.0.0",
+  "description": "Custom type family for AvioWeave UI, games, and HUDs. Ported from Kognabo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avioweave/typeface.git"
+  },
+  "homepage": "https://github.com/avioweave/typeface",
+  "bugs": {
+    "url": "https://github.com/avioweave/typeface/issues"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "exports": {
+    "./font.css": "./dist/font.css",
+    "./manifest.json": "./dist/font-manifest.json",
+    "./open-type-features.json": "./dist/open-type-features.json",
+    "./unicode-coverage.json": "./dist/unicode-coverage.json",
+    "./vertical-metrics.json": "./dist/vertical-metrics.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "npm run build:fonts && npm run build:package && npm run build:concepts-web && npm run build:showcase",
+    "build:fonts": "node scripts/build-fonts.mjs",
+    "build:package": "node scripts/build-package.mjs",
+    "build:showcase": "vite build && node scripts/generate-showcase-routing.mjs",
+    "dev": "vite dev",
+    "build:atlas": "node scripts/generate-atlas.mjs",
+    "build:bold": "node scripts/generate-bold.mjs",
+    "build:bold-italic": "node scripts/generate-bold-italic.mjs",
+    "build:italic": "node scripts/generate-italic.mjs",
+    "build:mono": "node scripts/generate-mono.mjs",
+    "build:variable": "node scripts/build-variable-font.mjs",
+    "build:specimens": "node scripts/generate-specimens.mjs",
+    "proof:sheet": "python3 scripts/python/proof-sheet.py",
+    "proof:punctuation": "python3 scripts/python/specimen-punctuation.py",
+    "ci": "npm run verify",
+    "logo:render": "node scripts/render-repo-logo.mjs",
+    "test": "node --test \"scripts/**/*.test.mjs\"",
+    "build:directions": "node scripts/generate-directions.mjs && python3 scripts/python/remove-overlaps.py",
+    "proofs:directions": "fail=0; for f in directions/*.ttf; do n=$(basename \"$f\" .ttf | sed 's/Kognabo-//'); python3 scripts/python/proof-sheet.py \"$f\" --out \"proofs/direction-$n.png\" || fail=1; done; if [ $fail -ne 0 ]; then exit 1; fi; python3 scripts/python/direction-comparison.py",
+    "specimen:caps": "for f in directions/Kognabo-04-mechanical*.ttf; do n=$(basename \"$f\" .ttf | sed 's/Kognabo-//'); python3 scripts/python/specimen-uppercase-numerals.py \"$f\" --out \"proofs/specimen-caps-$n.png\"; done",
+    "proofs": "fail=0; for f in fonts/Kognabo-*.ttf; do name=$(basename \"$f\" .ttf | sed 's/Kognabo-//' | tr '[:upper:]' '[:lower:]'); echo \"Proof: $f\"; python3 scripts/python/proof-sheet.py \"$f\" --out \"proofs/$name.png\" || fail=1; done; exit $fail",
+    "proofs:symbols": "fail=0; for f in fonts/Kognabo-*.ttf; do name=$(basename \"$f\" .ttf | sed 's/Kognabo-//' | tr '[:upper:]' '[:lower:]'); python3 scripts/python/symbol-sheet.py \"$f\" --out \"proofs/symbols-$name.png\" || fail=1; done; exit $fail",
+    "test:spacing": "python3 scripts/python/spacing-analysis.py directions/Kognabo-04-mechanical.ttf --out proofs/mechanical-spacing.png --json proofs/mechanical-spacing.json",
+    "test:contrast": "node scripts/contrast-check.mjs",
+    "test:ocr-json": "node --test scripts/ocr-readability.test.mjs",
+    "test:ocr": "fail=0; for f in fonts/Kognabo-*.ttf directions/Kognabo-04-mechanical.ttf; do echo \"OCR: $f\"; python3 scripts/python/ocr-readability-test.py \"$f\" --threshold 0.45 || fail=1; done; exit $fail",
+    "test:raster": "fail=0; for f in fonts/Kognabo-*.ttf directions/Kognabo-04-mechanical.ttf; do echo \"Raster: $f\"; python3 scripts/python/rasterization-test.py \"$f\" || fail=1; done; exit $fail",
+    "validate:mechanical": "python3 scripts/python/validate-mechanical.py",
+    "validate": "node scripts/validate-font-build.mjs",
+    "verify:showcase-routing": "node scripts/verify-showcase-routing.mjs",
+    "check:forgejo-auth": "node scripts/check-forgejo-workflow-auth.mjs",
+    "check:workflow-timeouts": "node scripts/check-workflow-timeouts.mjs",
+    "check:winding": "node scripts/check-glyph-winding.mjs",
+    "check:coverage-ordering": "python3 scripts/python/check-coverage-ordering.py",
+    "verify": "npm run build && npm run test && npm run verify:showcase-routing && npm run validate && npm run check:forgejo-auth && npm run check:workflow-timeouts && npm run check:winding && npm run check:coverage-ordering",
+    "build:concepts-web": "node scripts/build-concepts-web.mjs"
+  },
+  "devDependencies": {
+    "@kognabo/lab-controls": "^1.5.0",
+    "@vitejs/plugin-react": "^6.1.0",
+    "opentype.js": "^2.0.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.2",
+    "vite": "^8.2.2",
+    "yaml": "^2.9.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "concept": "Concept A – Humanist",
+  "evaluator": "Wren Calloway",
+  "date": "2026-08-21",
+  "scores": {
+    "visual-identity": 4,
+    "versatility": 3.5,
+    "general-readability": 4,
+    "small-size-readability": 3,
+    "ocr-accuracy": 3,
+    "ambiguous-glyph-clarity": 3.5,
+    "numeral-clarity": 3.5,
+    "punctuation-clarity": 3.5,
+    "bold-italic-potential": 4,
+    "long-form-suitability": 4
+  },
+  "notes": "Stroke contrast (sw=85/thin=55) gives personality and helps readability in long text. Thinner crossbars may struggle at very small sizes and in OCR. Good expansion potential — natural italic and bold axes. Identity feels warm but may not read as distinctly 'game' without refinement.",
+  "superseded": "Scores were not validated against rendered output. See issue #138."
+}

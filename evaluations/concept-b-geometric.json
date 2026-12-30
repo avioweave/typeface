@@ -1,0 +1,19 @@
+{
+  "concept": "Concept B – Geometric",
+  "evaluator": "Wren Calloway",
+  "date": "2026-08-21",
+  "scores": {
+    "visual-identity": 3,
+    "versatility": 4,
+    "general-readability": 3.5,
+    "small-size-readability": 3.5,
+    "ocr-accuracy": 3.5,
+    "ambiguous-glyph-clarity": 3.5,
+    "numeral-clarity": 4,
+    "punctuation-clarity": 3.5,
+    "bold-italic-potential": 3,
+    "long-form-suitability": 3
+  },
+  "notes": "Even stroke weight (sw=75/thin=75) is clean and modern. Wider I (340) with bars improves differentiation from l. Uniform strokes help OCR and small sizes. Feels generic — less brand distinctiveness. Bold is straightforward but true italic is harder from a geometric base. Monotone rhythm fatigues in long reading.",
+  "superseded": "Scores were not validated against rendered output. See issue #138."
+}

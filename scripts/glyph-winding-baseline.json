@@ -1,0 +1,133 @@
+{
+  "fonts/Kognabo-Bold.ttf": [
+    "Eth",
+    "Oslash",
+    "Q",
+    "at",
+    "oslash",
+    "zero.slash"
+  ],
+  "fonts/Kognabo-BoldItalic.ttf": [
+    "Eth",
+    "Oslash",
+    "Q",
+    "Thorn",
+    "ordfeminine",
+    "oslash",
+    "paragraph",
+    "peseta",
+    "registered",
+    "zero.slash"
+  ],
+  "fonts/Kognabo-Italic.ttf": [
+    "Eth",
+    "Oslash",
+    "Q",
+    "Thorn",
+    "eight",
+    "eight.tnum",
+    "ordfeminine",
+    "oslash",
+    "paragraph",
+    "peseta",
+    "registered",
+    "zero.slash"
+  ],
+  "fonts/Kognabo-Mono.ttf": [
+    "Eth",
+    "Oslash",
+    "Q",
+    "at",
+    "digit0",
+    "digit0.tnum",
+    "oslash",
+    "zero.slash"
+  ],
+  "fonts/Kognabo-Regular.ttf": [
+    "Eth",
+    "Oslash",
+    "Q",
+    "eight",
+    "eight.tnum",
+    "oslash",
+    "zero.slash"
+  ],
+  "fonts/Kognabo-Variable.ttf": [
+    "index:10",
+    "index:15",
+    "index:208",
+    "index:216",
+    "index:248",
+    "index:310",
+    "index:312"
+  ],
+  "directions/Kognabo-01-neo-grotesque.ttf": [
+    "Q",
+    "ampersand",
+    "at",
+    "eight"
+  ],
+  "directions/Kognabo-02-humanist.ttf": [
+    "Q",
+    "ampersand",
+    "eight"
+  ],
+  "directions/Kognabo-03-geometric.ttf": [
+    "D",
+    "Q",
+    "eight"
+  ],
+  "directions/Kognabo-04-mechanical-bold.ttf": [
+    "Q",
+    "ampersand",
+    "at"
+  ],
+  "directions/Kognabo-04-mechanical-italic.ttf": [
+    "Q",
+    "at",
+    "eight"
+  ],
+  "directions/Kognabo-04-mechanical-light.ttf": [
+    "Q",
+    "at",
+    "eight"
+  ],
+  "directions/Kognabo-04-mechanical.ttf": [
+    "Q",
+    "at",
+    "eight"
+  ],
+  "directions/Kognabo-05-high-contrast.ttf": [
+    "Q",
+    "ampersand",
+    "at",
+    "eight"
+  ],
+  "directions/Kognabo-06-rounded.ttf": [
+    "Q",
+    "eight"
+  ],
+  "directions/Kognabo-07-condensed-ui.ttf": [
+    "Q",
+    "at",
+    "eight"
+  ],
+  "directions/Kognabo-08-superellipse-bold-italic.ttf": [
+    "Q",
+    "ampersand",
+    "at"
+  ],
+  "directions/Kognabo-08-superellipse-bold.ttf": [
+    "Q",
+    "ampersand",
+    "at"
+  ],
+  "directions/Kognabo-08-superellipse-italic.ttf": [
+    "Q",
+    "eight"
+  ],
+  "directions/Kognabo-08-superellipse.ttf": [
+    "Q",
+    "eight"
+  ]
+}

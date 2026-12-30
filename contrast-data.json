@@ -1,0 +1,81 @@
+{
+  "scenarios": [
+    {
+      "name": "Light UI",
+      "className": "contrast-sample--light",
+      "sample": "Inventory · Gold 1050 · I l 1 · O 0",
+      "surfaces": ["bright", "flat"]
+    },
+    {
+      "name": "Dark UI",
+      "className": "contrast-sample--dark",
+      "sample": "Quest Complete · Wood ×10 · rn m",
+      "surfaces": ["dark", "flat"]
+    },
+    {
+      "name": "World Overlay",
+      "className": "contrast-sample--teal",
+      "sample": "Play Minigame · S 5 · B 8",
+      "surfaces": ["translucent", "saturated"]
+    },
+    {
+      "name": "Bright FX",
+      "className": "contrast-sample--glow",
+      "sample": "Create Character · 12/25 · 99%",
+      "surfaces": ["effect-heavy", "glow"]
+    },
+    {
+      "name": "Pure White",
+      "className": "contrast-sample--white",
+      "sample": "HP 100 · Timer 03:45 · I l 1 · O 0",
+      "surfaces": ["bright", "flat", "high-contrast"]
+    },
+    {
+      "name": "Parchment",
+      "className": "contrast-sample--parchment",
+      "sample": "Chapter 3 · Volume 12 · Quest Log",
+      "surfaces": ["bright", "textured", "warm"]
+    },
+    {
+      "name": "OLED Black",
+      "className": "contrast-sample--oled",
+      "sample": "Settings · Gold 1050 · S 5 · B 8",
+      "surfaces": ["dark", "flat", "high-contrast"]
+    },
+    {
+      "name": "Stone Texture",
+      "className": "contrast-sample--stone",
+      "sample": "Dungeon · Level 12 · rn m · O 0",
+      "surfaces": ["dark", "textured", "noisy"]
+    },
+    {
+      "name": "Forest Canopy",
+      "className": "contrast-sample--forest",
+      "sample": "Forage · Wood ×10 · 12/25 · 99%",
+      "surfaces": ["translucent", "saturated", "natural"]
+    },
+    {
+      "name": "Sunset Gradient",
+      "className": "contrast-sample--sunset",
+      "sample": "Day 7 · Travel · I l 1 · S 5",
+      "surfaces": ["gradient", "warm", "mid-tone"]
+    },
+    {
+      "name": "HUD Translucent",
+      "className": "contrast-sample--hud",
+      "sample": "HP 42/100 · MP 13 · Qty 0037",
+      "surfaces": ["translucent", "overlay", "dark"]
+    },
+    {
+      "name": "Snow Glare",
+      "className": "contrast-sample--snow",
+      "sample": "Frost Biome · -12°C · I l 1 · O 0",
+      "surfaces": ["bright", "gradient", "desaturated"]
+    }
+  ],
+  "sizes": [
+    { "label": "Heading", "sizePx": 28, "weight": 700 },
+    { "label": "Body", "sizePx": 16, "weight": 400 },
+    { "label": "Small UI", "sizePx": 12, "weight": 400 }
+  ]
+}

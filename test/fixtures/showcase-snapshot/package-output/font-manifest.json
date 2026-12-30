@@ -1,0 +1,80 @@
+{
+  "name": "@kognabo/font",
+  "version": "0.0.0",
+  "description": "Custom type family for the Kognabo platform, games, and UI.",
+  "artifactCount": 5,
+  "totalSizeBytes": 76,
+  "preload": {
+    "fileName": "Kognabo-Latin-Regular.woff2",
+    "packagePath": "dist/fonts/Kognabo-Latin-Regular.woff2",
+    "reason": "Preload the regular WOFF2 web face first and lazy-load the rest."
+  },
+  "missingGlyph": {
+    "glyphName": ".notdef",
+    "status": "pending-font-binaries",
+    "requirement": "Ship an intentional .notdef glyph instead of a tool-generated fallback.",
+    "rationale": "Unsupported-character bugs should fail loudly in UI captures, OCR tests, and specimens.",
+    "validation": [
+      "Render at least one unsupported code point through packaged binaries.",
+      "Confirm the same missing-glyph shape appears in app UI, browser CSS, and specimen output.",
+      "Keep the shape legible at small UI sizes and high-contrast extremes."
+    ],
+    "sampleCodePoints": [
+      "U+0378",
+      "U+0379",
+      "U+E000"
+    ]
+  },
+  "artifacts": [
+    {
+      "fileName": "Kognabo-Latin-Bold.woff2",
+      "relativePath": "Kognabo-Latin-Bold.woff2",
+      "format": "woff2",
+      "sizeBytes": 12,
+      "packagePath": "dist/fonts/Kognabo-Latin-Bold.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Latin-Regular.woff2",
+      "relativePath": "Kognabo-Latin-Regular.woff2",
+      "format": "woff2",
+      "sizeBytes": 15,
+      "packagePath": "dist/fonts/Kognabo-Latin-Regular.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Regular-latin.woff2",
+      "relativePath": "Kognabo-Regular-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 22,
+      "packagePath": "dist/fonts/Kognabo-Regular-latin.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Regular.ttf",
+      "relativePath": "Kognabo-Regular.ttf",
+      "format": "ttf",
+      "sizeBytes": 12,
+      "packagePath": "dist/fonts/Kognabo-Regular.ttf",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Regular.woff2",
+      "relativePath": "Kognabo-Regular.woff2",
+      "format": "woff2",
+      "sizeBytes": 15,
+      "packagePath": "dist/fonts/Kognabo-Regular.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    }
+  ]
+}

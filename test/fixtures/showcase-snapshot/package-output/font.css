@@ -1,0 +1,91 @@
+@font-face {
+  font-family: "Kognabo Font";
+  src: url("./fonts/Kognabo-Latin-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+
+@font-face {
+  font-family: "Kognabo Font";
+  src: url("./fonts/Kognabo-Latin-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+/* Preload recommendation: preload ./fonts/Kognabo-Latin-Regular.woff2 first; defer other faces until needed. */
+
+@font-face {
+  font-family: "Kognabo Font";
+  src: url("./fonts/Kognabo-Regular-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+
+@font-face {
+  font-family: "Kognabo Font";
+  src: url("./fonts/Kognabo-Regular.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: "Kognabo Font";
+  src: url("./fonts/Kognabo-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+
+.kognabo-font {
+  font-family: "Kognabo Font", ui-sans-serif, system-ui, sans-serif;
+}
+.kognabo-feature-kerning {
+  font-kerning: normal;
+  font-feature-settings: "kern" 1;
+}
+.kognabo-feature-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+.kognabo-feature-proportional {
+  font-variant-numeric: proportional-nums;
+  font-feature-settings: "pnum" 1;
+}
+.kognabo-feature-lining {
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+}
+.kognabo-feature-oldstyle {
+  font-variant-numeric: oldstyle-nums;
+  font-feature-settings: "onum" 1;
+}
+.kognabo-feature-slashed-zero {
+  font-variant-numeric: slashed-zero;
+  font-feature-settings: "zero" 1;
+}
+.kognabo-feature-fractions {
+  font-variant-numeric: diagonal-fractions;
+  font-feature-settings: "frac" 1;
+}
+.kognabo-feature-ordinals {
+  font-variant-numeric: ordinal;
+  font-feature-settings: "ordn" 1;
+}
+.kognabo-feature-common-ligatures {
+  font-variant-ligatures: common-ligatures;
+  font-feature-settings: "liga" 1;
+}
+.kognabo-feature-no-ligatures {
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0;
+}

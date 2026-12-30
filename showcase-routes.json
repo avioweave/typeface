@@ -1,0 +1,122 @@
+{
+  "origin": "https://font.kognabo.com",
+  "groups": [
+    {
+      "id": "specimen",
+      "label": "Specimens",
+      "summary": "Preview the type family at various sizes, weights, and contexts."
+    },
+    {
+      "id": "validation",
+      "label": "Validation",
+      "summary": "Stress tests for rasterization, contrast, OCR, and ambiguous glyphs."
+    },
+    {
+      "id": "packaging",
+      "label": "Packaging",
+      "summary": "Artifact inventory, preload guidance, and Unicode coverage."
+    }
+  ],
+  "routes": [
+    {
+      "path": "compare",
+      "groupId": "specimen",
+      "title": "Compare Directions",
+      "description": "Every built face, same text. Drag size to 12–14px to see the differences that matter.",
+      "summary": "Side-by-side comparison of every family style and concept direction at adjustable size.",
+      "utility": "Identifies which faces hold up at small sizes and which collapse.",
+      "functions": [
+        "face comparison",
+        "size slider"
+      ]
+    },
+    {
+      "path": "preview",
+      "groupId": "specimen",
+      "title": "Preview Specimen",
+      "description": "Hero specimen and UI tone samples using the current font build.",
+      "summary": "Large-scale preview of the primary type face with game UI pill samples.",
+      "utility": "Quick visual check that the font reads correctly in headline and UI contexts.",
+      "functions": [
+        "hero specimen",
+        "UI pills"
+      ]
+    },
+    {
+      "path": "raster",
+      "groupId": "validation",
+      "title": "Raster Stress Sizes",
+      "description": "Fixed-pixel specimens to judge small-size collapse and OCR-sensitive glyph separation.",
+      "summary": "The ambiguous set rendered at 10–32px to test readability at screen sizes.",
+      "utility": "Catches rendering collapse before it ships to a real game UI.",
+      "functions": [
+        "raster sizes",
+        "OCR glyphs"
+      ]
+    },
+    {
+      "path": "contrast",
+      "groupId": "validation",
+      "title": "Contrast Extremes",
+      "description": "The font on twelve different game surfaces: light UI, dark UI, parchment, OLED, HUD, and more.",
+      "summary": "Tests every contrast scenario the type family will encounter in-game.",
+      "utility": "Proves legibility across light, dark, textured, translucent, and gradient backgrounds.",
+      "functions": [
+        "contrast scenarios",
+        "surface testing"
+      ]
+    },
+    {
+      "path": "features",
+      "groupId": "validation",
+      "title": "OpenType Features",
+      "description": "Toggle tabular figures, ligatures, ordinals, fractions, and other OpenType features.",
+      "summary": "Interactive specimen for every OpenType feature the family supports or plans to support.",
+      "utility": "Validates that feature tags render correctly and do not break glyph disambiguation.",
+      "functions": [
+        "tnum",
+        "liga",
+        "frac",
+        "zero",
+        "onum"
+      ]
+    },
+    {
+      "path": "mono",
+      "groupId": "specimen",
+      "title": "Mono Companion",
+      "description": "Tabular data, ambiguous-glyph checks, and code samples using Kognabo Mono.",
+      "summary": "Showcases the monospaced companion with numeric tables, disambiguation, and code blocks.",
+      "utility": "Validates the monospaced companion for alignment, disambiguation, and code readability.",
+      "functions": [
+        "tabular figures",
+        "ambiguous glyphs",
+        "code sample"
+      ]
+    },
+    {
+      "path": "coverage",
+      "groupId": "packaging",
+      "title": "Unicode Coverage",
+      "description": "Subset and Unicode range coverage for packaged artifacts.",
+      "summary": "Shows which Unicode ranges are covered by the current build.",
+      "utility": "Tracks intended script coverage as new glyphs land.",
+      "functions": [
+        "unicode ranges",
+        "subsets"
+      ]
+    },
+    {
+      "path": "artifacts",
+      "groupId": "packaging",
+      "title": "Bundled Artifacts",
+      "description": "Artifact inventory with file sizes, formats, and preload recommendations.",
+      "summary": "Lists every packaged font file with size and format metadata.",
+      "utility": "Helps integrators pick the right preload and lazy-load strategy.",
+      "functions": [
+        "artifact manifest",
+        "preload"
+      ]
+    }
+  ]
+}

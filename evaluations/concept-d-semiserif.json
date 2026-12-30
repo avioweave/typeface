@@ -1,0 +1,19 @@
+{
+  "concept": "Concept D – SemiSerif",
+  "evaluator": "Wren Calloway",
+  "date": "2026-08-21",
+  "scores": {
+    "visual-identity": 4,
+    "versatility": 4,
+    "general-readability": 4.5,
+    "small-size-readability": 4,
+    "ocr-accuracy": 4,
+    "ambiguous-glyph-clarity": 4.5,
+    "numeral-clarity": 4,
+    "punctuation-clarity": 4,
+    "bold-italic-potential": 4,
+    "long-form-suitability": 4.5
+  },
+  "notes": "Subtle entry/exit strokes (serifLen=25) on a moderate sans body (sw=80/thin=60) give the best of both worlds. Extra path complexity (1302 commands vs ~1032) from serifs adds anchoring that helps glyph differentiation — I has 25 path commands vs 15 for other concepts. The flares give l/I/1 clear visual distinction. Best readability scores overall. Moderate stroke contrast balances screen and print. Strong expansion potential — serifs can scale naturally into bold/italic.",
+  "superseded": "Scores were not validated against rendered output. Path-command counts cited in the notes do not reflect visual differences. See issue #138."
+}

@@ -1,0 +1,91 @@
+/* Showcase font faces.
+ * Sources come from dist/fonts, produced by `npm run build:fonts && npm run build:package`.
+ * Vite fingerprints and copies them into showcase-static/assets, so the built showcase
+ * always ships the same binaries the package publishes.
+ * Subset faces are listed before the full face so the browser prefers the smaller download.
+ */
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-Regular-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-Italic-latin.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-Italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-Bold-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-Bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-BoldItalic-latin.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+@font-face {
+  font-family: 'Kognabo Font Preview';
+  src: url('../../dist/fonts/Kognabo-BoldItalic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Kognabo Mono Preview';
+  src: url('../../dist/fonts/Kognabo-Mono-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0000-00FF;
+}
+
+@font-face {
+  font-family: 'Kognabo Mono Preview';
+  src: url('../../dist/fonts/Kognabo-Mono.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
