@@ -1,9 +1,8 @@
 # AvioWeave Typeface
 
-> **Working codename — not yet confirmed by Lewis.** Ported as-is from `@kognabo/font`
-> (git.lewismoten.com, kognabo org); the AvioWeave name/scope hasn't been reviewed by Lewis yet.
-> No name collision found on GitHub (`avioweave/typeface` was free) or with Lewis's unrelated
-> Front Royal Street Atlas project.
+Ported as-is from `@kognabo/font`
+(git.lewismoten.com, kognabo org). No name collision found on GitHub (`avioweave/typeface` was free)
+or with Lewis's unrelated Front Royal Street Atlas project.
 
 A custom type family, designed from scratch specifically to avoid third-party font licensing
 risk and to carry OpenType features most UI fonts don't bother with, built for game UI, HUDs and
