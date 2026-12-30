@@ -1,0 +1,124 @@
+{
+  "packageName": "@kognabo/font",
+  "packageVersion": "0.0.0",
+  "status": "mismatched",
+  "notes": "3 vertical metric mismatch(es) found across font styles.",
+  "artifacts": [
+    {
+      "fileName": "Kognabo-Bold.ttf",
+      "os2Version": 3,
+      "sTypoAscender": 800,
+      "sTypoDescender": -200,
+      "sTypoLineGap": 0,
+      "usWinAscent": 890,
+      "usWinDescent": 210,
+      "sxHeight": 510,
+      "sCapHeight": 710,
+      "hheaAscender": 800,
+      "hheaDescender": -200,
+      "hheaLineGap": 0,
+      "unitsPerEm": 1000
+    },
+    {
+      "fileName": "Kognabo-BoldItalic.ttf",
+      "os2Version": 3,
+      "sTypoAscender": 800,
+      "sTypoDescender": -200,
+      "sTypoLineGap": 0,
+      "usWinAscent": 890,
+      "usWinDescent": 210,
+      "sxHeight": 510,
+      "sCapHeight": 710,
+      "hheaAscender": 800,
+      "hheaDescender": -200,
+      "hheaLineGap": 0,
+      "unitsPerEm": 1000
+    },
+    {
+      "fileName": "Kognabo-Italic.ttf",
+      "os2Version": 3,
+      "sTypoAscender": 800,
+      "sTypoDescender": -200,
+      "sTypoLineGap": 0,
+      "usWinAscent": 890,
+      "usWinDescent": 210,
+      "sxHeight": 510,
+      "sCapHeight": 710,
+      "hheaAscender": 800,
+      "hheaDescender": -200,
+      "hheaLineGap": 0,
+      "unitsPerEm": 1000
+    },
+    {
+      "fileName": "Kognabo-Mono.ttf",
+      "os2Version": 3,
+      "sTypoAscender": 800,
+      "sTypoDescender": -200,
+      "sTypoLineGap": 0,
+      "usWinAscent": 880,
+      "usWinDescent": 210,
+      "sxHeight": 500,
+      "sCapHeight": 700,
+      "hheaAscender": 800,
+      "hheaDescender": -200,
+      "hheaLineGap": 0,
+      "unitsPerEm": 1000
+    },
+    {
+      "fileName": "Kognabo-Regular.ttf",
+      "os2Version": 3,
+      "sTypoAscender": 800,
+      "sTypoDescender": -200,
+      "sTypoLineGap": 0,
+      "usWinAscent": 890,
+      "usWinDescent": 210,
+      "sxHeight": 510,
+      "sCapHeight": 710,
+      "hheaAscender": 800,
+      "hheaDescender": -200,
+      "hheaLineGap": 0,
+      "unitsPerEm": 1000
+    },
+    {
+      "fileName": "Kognabo-Variable.ttf",
+      "os2Version": 4,
+      "sTypoAscender": 800,
+      "sTypoDescender": -200,
+      "sTypoLineGap": 0,
+      "usWinAscent": 890,
+      "usWinDescent": 210,
+      "sxHeight": 510,
+      "sCapHeight": 710,
+      "hheaAscender": 800,
+      "hheaDescender": -200,
+      "hheaLineGap": 0,
+      "unitsPerEm": 1000
+    }
+  ],
+  "consistency": {
+    "referenceFile": "Kognabo-Bold.ttf",
+    "mismatches": [
+      {
+        "field": "usWinAscent",
+        "expected": 890,
+        "actual": 880,
+        "referenceFile": "Kognabo-Bold.ttf",
+        "mismatchFile": "Kognabo-Mono.ttf"
+      },
+      {
+        "field": "sxHeight",
+        "expected": 510,
+        "actual": 500,
+        "referenceFile": "Kognabo-Bold.ttf",
+        "mismatchFile": "Kognabo-Mono.ttf"
+      },
+      {
+        "field": "sCapHeight",
+        "expected": 710,
+        "actual": 700,
+        "referenceFile": "Kognabo-Bold.ttf",
+        "mismatchFile": "Kognabo-Mono.ttf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "name": "@kognabo/font",
+  "version": "0.0.0",
+  "description": "Custom type family for the Kognabo platform, games, and UI.",
+  "artifactCount": 18,
+  "totalSizeBytes": 579476,
+  "preload": {
+    "fileName": "Kognabo-Mono-latin.woff2",
+    "packagePath": "dist/fonts/Kognabo-Mono-latin.woff2",
+    "reason": "Preload the regular WOFF2 web face first and lazy-load the rest."
+  },
+  "missingGlyph": {
+    "glyphName": ".notdef",
+    "status": "pending-font-binaries",
+    "requirement": "Ship an intentional .notdef glyph instead of a tool-generated fallback.",
+    "rationale": "Unsupported-character bugs should fail loudly in UI captures, OCR tests, and specimens.",
+    "validation": [
+      "Render at least one unsupported code point through packaged binaries.",
+      "Confirm the same missing-glyph shape appears in app UI, browser CSS, and specimen output.",
+      "Keep the shape legible at small UI sizes and high-contrast extremes."
+    ],
+    "sampleCodePoints": [
+      "U+0378",
+      "U+0379",
+      "U+E000"
+    ]
+  },
+  "artifacts": [
+    {
+      "fileName": "Kognabo-Bold-latin.woff2",
+      "relativePath": "Kognabo-Bold-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 13776,
+      "packagePath": "dist/fonts/Kognabo-Bold-latin.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Bold.ttf",
+      "relativePath": "Kognabo-Bold.ttf",
+      "format": "ttf",
+      "sizeBytes": 61188,
+      "packagePath": "dist/fonts/Kognabo-Bold.ttf",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Bold.woff2",
+      "relativePath": "Kognabo-Bold.woff2",
+      "format": "woff2",
+      "sizeBytes": 14876,
+      "packagePath": "dist/fonts/Kognabo-Bold.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-BoldItalic-latin.woff2",
+      "relativePath": "Kognabo-BoldItalic-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 14276,
+      "packagePath": "dist/fonts/Kognabo-BoldItalic-latin.woff2",
+      "fontStyle": "italic",
+      "fontWeight": 700,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-BoldItalic.ttf",
+      "relativePath": "Kognabo-BoldItalic.ttf",
+      "format": "ttf",
+      "sizeBytes": 61592,
+      "packagePath": "dist/fonts/Kognabo-BoldItalic.ttf",
+      "fontStyle": "italic",
+      "fontWeight": 700,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-BoldItalic.woff2",
+      "relativePath": "Kognabo-BoldItalic.woff2",
+      "format": "woff2",
+      "sizeBytes": 15380,
+      "packagePath": "dist/fonts/Kognabo-BoldItalic.woff2",
+      "fontStyle": "italic",
+      "fontWeight": 700,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Italic-latin.woff2",
+      "relativePath": "Kognabo-Italic-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 13820,
+      "packagePath": "dist/fonts/Kognabo-Italic-latin.woff2",
+      "fontStyle": "italic",
+      "fontWeight": 400,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Italic.ttf",
+      "relativePath": "Kognabo-Italic.ttf",
+      "format": "ttf",
+      "sizeBytes": 61316,
+      "packagePath": "dist/fonts/Kognabo-Italic.ttf",
+      "fontStyle": "italic",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Italic.woff2",
+      "relativePath": "Kognabo-Italic.woff2",
+      "format": "woff2",
+      "sizeBytes": 14904,
+      "packagePath": "dist/fonts/Kognabo-Italic.woff2",
+      "fontStyle": "italic",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Mono-latin.woff2",
+      "relativePath": "Kognabo-Mono-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 7924,
+      "packagePath": "dist/fonts/Kognabo-Mono-latin.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Mono.ttf",
+      "relativePath": "Kognabo-Mono.ttf",
+      "format": "ttf",
+      "sizeBytes": 31156,
+      "packagePath": "dist/fonts/Kognabo-Mono.ttf",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Mono.woff2",
+      "relativePath": "Kognabo-Mono.woff2",
+      "format": "woff2",
+      "sizeBytes": 9708,
+      "packagePath": "dist/fonts/Kognabo-Mono.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Regular-latin.woff2",
+      "relativePath": "Kognabo-Regular-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 13056,
+      "packagePath": "dist/fonts/Kognabo-Regular-latin.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Regular.ttf",
+      "relativePath": "Kognabo-Regular.ttf",
+      "format": "ttf",
+      "sizeBytes": 61056,
+      "packagePath": "dist/fonts/Kognabo-Regular.ttf",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Regular.woff2",
+      "relativePath": "Kognabo-Regular.woff2",
+      "format": "woff2",
+      "sizeBytes": 14132,
+      "packagePath": "dist/fonts/Kognabo-Regular.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Variable-latin.woff2",
+      "relativePath": "Kognabo-Variable-latin.woff2",
+      "format": "woff2",
+      "sizeBytes": 30988,
+      "packagePath": "dist/fonts/Kognabo-Variable-latin.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": "U+0000-00FF"
+    },
+    {
+      "fileName": "Kognabo-Variable.ttf",
+      "relativePath": "Kognabo-Variable.ttf",
+      "format": "ttf",
+      "sizeBytes": 107416,
+      "packagePath": "dist/fonts/Kognabo-Variable.ttf",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    },
+    {
+      "fileName": "Kognabo-Variable.woff2",
+      "relativePath": "Kognabo-Variable.woff2",
+      "format": "woff2",
+      "sizeBytes": 32912,
+      "packagePath": "dist/fonts/Kognabo-Variable.woff2",
+      "fontStyle": "normal",
+      "fontWeight": 400,
+      "unicodeRange": null
+    }
+  ]
+}

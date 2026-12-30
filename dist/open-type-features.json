@@ -1,0 +1,231 @@
+{
+  "packageName": "@kognabo/font",
+  "packageVersion": "0.0.0",
+  "generatedAtPurpose": "Machine-readable helper manifest for OpenType feature evaluation.",
+  "features": [
+    {
+      "tag": "kern",
+      "friendlyName": "Kerning",
+      "cssClass": "kognabo-feature-kerning",
+      "cssDeclaration": "font-kerning: normal;",
+      "cssFallback": "font-feature-settings: \"kern\" 1;",
+      "status": "implemented",
+      "defaultState": "default-on",
+      "purpose": "Tighten common Latin pairs (AV, To, LT, ry, quotes, punctuation) in headings, body text, and UI labels.",
+      "affectedGlyphs": [
+        "AV",
+        "AW",
+        "AY",
+        "AT",
+        "To",
+        "Tr",
+        "LT",
+        "LV",
+        "Fa",
+        "Pa",
+        "ry",
+        "re"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "tnum",
+      "friendlyName": "Tabular figures",
+      "cssClass": "kognabo-feature-tabular",
+      "cssDeclaration": "font-variant-numeric: tabular-nums;",
+      "cssFallback": "font-feature-settings: \"tnum\" 1;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "purpose": "Keep changing UI numbers aligned without layout shift.",
+      "affectedGlyphs": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "pnum",
+      "friendlyName": "Proportional figures",
+      "cssClass": "kognabo-feature-proportional",
+      "cssDeclaration": "font-variant-numeric: proportional-nums;",
+      "cssFallback": "font-feature-settings: \"pnum\" 1;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "purpose": "Use proportionally spaced numerals in prose and mixed-case UI.",
+      "affectedGlyphs": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "lnum",
+      "friendlyName": "Lining figures",
+      "cssClass": "kognabo-feature-lining",
+      "cssDeclaration": "font-variant-numeric: lining-nums;",
+      "cssFallback": "font-feature-settings: \"lnum\" 1;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "purpose": "Compare uppercase-aligned numerals in headings, stats, and technical UI.",
+      "affectedGlyphs": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "onum",
+      "friendlyName": "Old-style figures",
+      "cssClass": "kognabo-feature-oldstyle",
+      "cssDeclaration": "font-variant-numeric: oldstyle-nums;",
+      "cssFallback": "font-feature-settings: \"onum\" 1;",
+      "status": "helper-only",
+      "defaultState": "optional",
+      "purpose": "Compare text-style numerals for lore, books, and decorative copy without making them default.",
+      "affectedGlyphs": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "advertised": false,
+      "notes": "Helper scaffold only. Validate generated binaries before claiming support."
+    },
+    {
+      "tag": "zero",
+      "friendlyName": "Slashed zero",
+      "cssClass": "kognabo-feature-slashed-zero",
+      "cssDeclaration": "font-variant-numeric: slashed-zero;",
+      "cssFallback": "font-feature-settings: \"zero\" 1;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "purpose": "Separate zero from uppercase O in codes, coordinates, and OCR-sensitive text.",
+      "affectedGlyphs": [
+        "0"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "frac",
+      "friendlyName": "Diagonal fractions",
+      "cssClass": "kognabo-feature-fractions",
+      "cssDeclaration": "font-variant-numeric: diagonal-fractions;",
+      "cssFallback": "font-feature-settings: \"frac\" 1;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "purpose": "Render common fractions more cleanly in crafting, loot, and stat text.",
+      "affectedGlyphs": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "1/4",
+        "3/4",
+        "1/5",
+        "2/5",
+        "3/5",
+        "4/5",
+        "1/6",
+        "5/6",
+        "1/8",
+        "3/8",
+        "5/8",
+        "7/8"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "ordn",
+      "friendlyName": "Ordinals",
+      "cssClass": "kognabo-feature-ordinals",
+      "cssDeclaration": "font-variant-numeric: ordinal;",
+      "cssFallback": "font-feature-settings: \"ordn\" 1;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "purpose": "Substitute feminine/masculine ordinal indicators (a, o) with their superscript forms.",
+      "affectedGlyphs": [
+        "a",
+        "o"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary."
+    },
+    {
+      "tag": "liga",
+      "friendlyName": "Common ligatures",
+      "cssClass": "kognabo-feature-common-ligatures",
+      "cssDeclaration": "font-variant-ligatures: common-ligatures;",
+      "cssFallback": "font-feature-settings: \"liga\" 1;",
+      "status": "implemented",
+      "defaultState": "default-on",
+      "helperMode": "enable",
+      "comparisonGroup": "common-ligatures",
+      "purpose": "Standard f-ligatures (fi, fl, ff, ffi, ffl) for improved readability.",
+      "affectedGlyphs": [
+        "ff",
+        "fi",
+        "fl",
+        "ffi",
+        "ffl"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary. comparisonGroup links enable/disable showcase helpers for the same OpenType tag."
+    },
+    {
+      "tag": "liga",
+      "friendlyName": "Disable common ligatures",
+      "cssClass": "kognabo-feature-no-ligatures",
+      "cssDeclaration": "font-variant-ligatures: none;",
+      "cssFallback": "font-feature-settings: \"liga\" 0;",
+      "status": "implemented",
+      "defaultState": "optional",
+      "helperMode": "disable",
+      "comparisonGroup": "common-ligatures",
+      "purpose": "Force ligatures off for OCR and before/after comparison.",
+      "affectedGlyphs": [
+        "ff",
+        "fi",
+        "fl",
+        "ffi",
+        "ffl"
+      ],
+      "advertised": true,
+      "notes": "Implemented in font binary. comparisonGroup links enable/disable showcase helpers for the same OpenType tag."
+    }
+  ]
+}
