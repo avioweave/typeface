@@ -1,10 +1,9 @@
 # AvioWeave Typeface
 
-> **Working codename — not yet confirmed by Lewis.** This repo vendors and integrates
-> `kognabo/font` (git.lewismoten.com, kognabo org) for the AvioWeave family; the
-> AvioWeave name/scope for this repo hasn't been reviewed by Lewis yet. No name
-> collision found on GitHub (`avioweave/typeface` was free) or with Lewis's unrelated
-> Front Royal Street Atlas project.
+This repo vendors and integrates
+`kognabo/font` (git.lewismoten.com, kognabo org) for the AvioWeave family. No name
+collision found on GitHub (`avioweave/typeface` was free) or with Lewis's unrelated
+Front Royal Street Atlas project.
 
 This is **not** an AvioWeave-original typeface. It is AvioWeave's vendored copy of the
 **Kognabo** type family — a mature, MIT-licensed, custom-drawn font family built by the
