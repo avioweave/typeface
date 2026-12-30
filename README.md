@@ -1,5 +1,8 @@
 # AvioWeave Typeface
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 Ported as-is from `@kognabo/font`
 (git.lewismoten.com, kognabo org). No name collision found on GitHub (`avioweave/typeface` was free)
 or with Lewis's unrelated Front Royal Street Atlas project.
