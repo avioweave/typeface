@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kognabo Font — AvioWeave Typeface Specimen</title>
+<meta name="description" content="Live specimen of the Kognabo typeface, ported into AvioWeave/typeface — a custom type family built for game UI, HUDs and platform branding." />
+<style>
+  @font-face {
+    font-family: "Kognabo Font";
+    src: url("./fonts/Kognabo-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Kognabo Font";
+    src: url("./fonts/Kognabo-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Kognabo Font";
+    src: url("./fonts/Kognabo-Italic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Kognabo Font";
+    src: url("./fonts/Kognabo-BoldItalic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Kognabo Font Mono";
+    src: url("./fonts/Kognabo-Mono.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Kognabo Font Variable";
+    src: url("./fonts/Kognabo-Variable.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+  }
+
+  :root {
+    color-scheme: dark;
+  }
+  body {
+    margin: 0;
+    padding: 2.5rem clamp(1rem, 5vw, 4rem) 5rem;
+    background: #010B19;
+    color: #EAF6F6;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+  header svg { flex: none; }
+  h1 { font-size: 1.4rem; margin: 0; font-weight: 600; }
+  header p { margin: 0.2rem 0 0; color: #8fb3b3; font-size: 0.95rem; }
+  .status {
+    display: inline-block;
+    margin-top: .25rem;
+    font-size: .75rem;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: rgba(0,242,242,0.12);
+    color: #00F2F2;
+    border: 1px solid rgba(0,242,242,0.35);
+  }
+  section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #00F2F2;
+    margin: 0 0 1rem;
+  }
+  .kognabo { font-family: "Kognabo Font", ui-sans-serif, system-ui, sans-serif; }
+  .kognabo-mono { font-family: "Kognabo Font Mono", ui-monospace, monospace; }
+  .kognabo-var { font-family: "Kognabo Font Variable", ui-sans-serif, sans-serif; }
+  .huge { font-size: clamp(2.2rem, 7vw, 4.5rem); line-height: 1.05; margin: 0 0 0.5rem; }
+  .pangram { font-size: 1.6rem; margin: 0.3rem 0; }
+  .row { display: flex; flex-wrap: wrap; gap: 2.5rem; }
+  .weights p { margin: 0.35rem 0; font-size: 1.3rem; }
+  .italic { font-style: italic; }
+  .bold { font-weight: 700; }
+  table { border-collapse: collapse; font-size: 1.1rem; }
+  table td { padding: 0.2rem 0.75rem 0.2rem 0; }
+  .numerals span { font-size: 1.5rem; margin-right: 1rem; }
+  .ocr-test { font-size: 1.4rem; letter-spacing: 0.05em; }
+  footer { color: #5f7f7f; font-size: 0.8rem; }
+  a { color: #00F2F2; }
+  code { color: #8fb3b3; }
+</style>
+</head>
+<body>
+<header>
+  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 16 16" role="img" aria-label="AvioWeave typeface icon">
+    <rect x="0" y="0" width="16" height="16" rx="0" fill="#010B19"/>
+    <path fill="#FFFFFF" d="M1 14L6 2H10L15 14H12L8 4.5 4 14Z"/>
+    <rect x="2.5" y="9" width="11" height="2.2" rx="0" fill="#00F2F2"/>
+  </svg>
+  <div>
+    <h1>Kognabo Font — AvioWeave Typeface Specimen</h1>
+    <p>Custom type family ported from <code>@kognabo/font</code> · built for game UI, HUDs and platform branding · MIT</p>
+    <span class="status" id="font-status">loading fonts…</span>
+  </div>
+</header>
+
+<section>
+  <h2>Regular / Bold / Italic</h2>
+  <p class="huge kognabo">Aa Bb Gg 0123</p>
+  <p class="pangram kognabo">The quick avionics weave jogs by frozen quartz vats.</p>
+  <div class="row weights">
+    <div>
+      <p class="kognabo">Regular — Pack my box with five dozen liquor jugs.</p>
+      <p class="kognabo bold">Bold — Pack my box with five dozen liquor jugs.</p>
+      <p class="kognabo italic">Italic — Pack my box with five dozen liquor jugs.</p>
+      <p class="kognabo bold italic">Bold Italic — Pack my box with five dozen liquor jugs.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Disambiguation (OCR-focused design goal)</h2>
+  <p class="ocr-test kognabo">I l 1 &nbsp; O 0 &nbsp; S 5 &nbsp; B 8 &nbsp; rn m</p>
+  <p class="kognabo">FLIGHT 1083 · GATE B8 · SEAT 10A · O0O0 · Il1Il1</p>
+</section>
+
+<section>
+  <h2>Numerals &amp; figures</h2>
+  <table class="kognabo">
+    <tr><td>Lining:</td><td class="numerals"><span style="font-variant-numeric: lining-nums;">0123456789</span></td></tr>
+    <tr><td>Oldstyle:</td><td class="numerals"><span style="font-variant-numeric: oldstyle-nums;">0123456789</span></td></tr>
+    <tr><td>Tabular:</td><td class="numerals"><span style="font-variant-numeric: tabular-nums;">0123456789</span></td></tr>
+    <tr><td>Slashed zero:</td><td class="numerals"><span style="font-variant-numeric: slashed-zero;">0 00 2030</span></td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Ligatures &amp; kerning</h2>
+  <p class="huge kognabo" style="font-size:2.2rem;">fi fl ff ffi ffl — AV AW AY To Tr LT LV</p>
+</section>
+
+<section>
+  <h2>Mono</h2>
+  <p class="kognabo-mono" style="font-size:1.3rem;">const kognabo = "monospace 0O1lI";</p>
+</section>
+
+<section>
+  <h2>Variable weight axis</h2>
+  <div id="variable-demo"></div>
+</section>
+
+<section>
+  <h2>Font files</h2>
+  <table>
+    <tr><td><a href="./fonts/Kognabo-Regular.ttf">Kognabo-Regular.ttf</a></td></tr>
+    <tr><td><a href="./fonts/Kognabo-Bold.ttf">Kognabo-Bold.ttf</a></td></tr>
+    <tr><td><a href="./fonts/Kognabo-Italic.ttf">Kognabo-Italic.ttf</a></td></tr>
+    <tr><td><a href="./fonts/Kognabo-BoldItalic.ttf">Kognabo-BoldItalic.ttf</a></td></tr>
+    <tr><td><a href="./fonts/Kognabo-Mono.ttf">Kognabo-Mono.ttf</a></td></tr>
+    <tr><td><a href="./fonts/Kognabo-Variable.ttf">Kognabo-Variable.ttf</a></td></tr>
+  </table>
+</section>
+
+<footer>
+  Source: <a href="https://github.com/avioweave/typeface">github.com/avioweave/typeface</a> · ported from <code>kognabo/font</code> ·
+  part of the <a href="https://github.com/avioweave">AvioWeave</a> family.
+</footer>
+
+<script>
+  (function () {
+    var weights = [100, 300, 400, 500, 700, 900];
+    var container = document.getElementById('variable-demo');
+    weights.forEach(function (w) {
+      var p = document.createElement('p');
+      p.className = 'kognabo-var';
+      p.style.fontSize = '1.4rem';
+      p.style.margin = '0.3rem 0';
+      p.style.fontVariationSettings = '"wght" ' + w;
+      p.textContent = 'Weight ' + w + ' — Avionics Weave';
+      container.appendChild(p);
+    });
+
+    var statusEl = document.getElementById('font-status');
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () {
+        var ok = document.fonts.check('16px "Kognabo Font"') &&
+                 document.fonts.check('16px "Kognabo Font Mono"') &&
+                 document.fonts.check('16px "Kognabo Font Variable"');
+        statusEl.textContent = ok ? 'custom fonts loaded ✓' : 'custom fonts failed to load';
+        statusEl.style.color = ok ? '#00F2F2' : '#ff6666';
+        statusEl.style.borderColor = ok ? 'rgba(0,242,242,0.35)' : 'rgba(255,102,102,0.5)';
+      });
+    } else {
+      statusEl.textContent = 'FontFaceSet API unsupported';
+    }
+  })();
+</script>
+</body>
+</html>
