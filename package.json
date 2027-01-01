@@ -55,15 +55,15 @@
     "validate:mechanical": "python3 scripts/python/validate-mechanical.py",
     "validate": "node scripts/validate-font-build.mjs",
     "verify:showcase-routing": "node scripts/verify-showcase-routing.mjs",
-    "check:forgejo-auth": "node scripts/check-forgejo-workflow-auth.mjs",
-    "check:workflow-timeouts": "node scripts/check-workflow-timeouts.mjs",
     "check:winding": "node scripts/check-glyph-winding.mjs",
     "check:coverage-ordering": "python3 scripts/python/check-coverage-ordering.py",
-    "verify": "npm run build && npm run test && npm run verify:showcase-routing && npm run validate && npm run check:forgejo-auth && npm run check:workflow-timeouts && npm run check:winding && npm run check:coverage-ordering",
+    "verify": "npm run build && npm run test && npm run verify:showcase-routing && npm run validate && npm run check:winding && npm run check:coverage-ordering",
     "build:concepts-web": "node scripts/build-concepts-web.mjs"
   },
+  "optionalDependencies": {
+    "@kognabo/lab-controls": "^1.5.0"
+  },
   "devDependencies": {
-    "@kognabo/lab-controls": "^1.5.0",
     "@vitejs/plugin-react": "^6.1.0",
     "opentype.js": "^2.0.0",
     "react": "^19.2.8",

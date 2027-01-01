@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ReactRouterConfiguredKognaboGroupedLabAppShell } from '@kognabo/lab-controls';
 import { DEMO_CARDS, DEMO_GROUPS } from '../demo-data.ts';
-import repoLogoUrl from '../../../repo/repo-logo-masked.png';
+import repoLogoUrl from '../../public/repo-logo-masked.png';
 
 const FONT_LAB_BRAND = {
   title: 'Kognabo Font',
